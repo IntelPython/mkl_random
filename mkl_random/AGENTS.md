@@ -37,7 +37,7 @@ Package sources: the Cython extension, public API, and patching entry points.
   - the skip-ahead and leap-frog lists in `docs/source/how_to.rst`, if the
     generator supports either
   - `_ENGINES` in `benchmarks/benchmarks/_utils.py`, and `_ENGINES_BITS` if
-    the generator implements `viRngUniformBits32/64`
+    the generator implements `viRngUniformBits32` and `viRngUniformBits64`
 - Keep `freethreading_compatible=True` in `mklrand.pyx`.
 - New `mkl_random/*.py` and `interfaces/*.py` modules must be added to the
   matching `py.install_sources` call in `meson.build`, or they are not
