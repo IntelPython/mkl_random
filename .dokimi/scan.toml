@@ -1,0 +1,16 @@
+# Names the agent guidance uses that are not tracked in this repository. dokimi's repo scan
+# lists each one it cannot find as unresolved_ignored, with the reason, and never fails on it.
+[[ignore]]
+kind = "path"
+pattern = ".asv/"
+reason = "asv results directory, created by the benchmarks and gitignored"
+
+[[ignore]]
+kind = "path"
+pattern = "Library/bin"
+reason = "DLL directory of a Windows conda environment, not of this repository"
+
+[[ignore]]
+kind = "path"
+pattern = "numpy/random/tests"
+reason = "NumPy's test directory, which mkl_random/tests/third_party adapts"

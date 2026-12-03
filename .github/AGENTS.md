@@ -18,7 +18,9 @@ CI/CD workflows and repo automation.
 - `zizmor.yml` — GitHub Actions security lint
 - `agent-guidance.yml` — checks the commands and paths named in every
   `AGENTS.md` against the tree with dokimi (manifest `dokimi/repo.yaml`); the
-  `repo scan` report goes to the job summary and does not fail the job
+  `repo scan` report goes to the job summary and does not fail the job; names
+  that are not in the tree, such as gitignored or external ones, go in
+  `.dokimi/scan.toml` with a reason
 
 The three pip workflows test the editable install: `build_pip.yml` runs
 `pytest mkl_random/tests`, the clang workflows `pytest --pyargs mkl_random`.
