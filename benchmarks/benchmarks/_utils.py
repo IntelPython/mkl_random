@@ -47,8 +47,8 @@ _ENGINES = [
     "ARS5",
 ]
 
-# Generators that implement viRngUniformBits32/64, which full-range integer
-# fills and bytes() call directly.
+# Generators that implement viRngUniformBits32 and viRngUniformBits64, which
+# full-range integer fills and bytes() call directly.
 _ENGINES_BITS = [
     "MT19937",
     "SFMT19937",
