@@ -18,7 +18,7 @@ requirements:
       - cmake
       - ninja
     host:
-      - meson-python >=0.16.0
+      - meson-python >=0.18.0
       - meson >=1.8.3
       - python
       - mkl-devel
