@@ -17,10 +17,10 @@ CI/CD workflows and repo automation.
 - `openssf-scorecard.yml` — OpenSSF Scorecard
 - `zizmor.yml` — GitHub Actions security lint
 - `agent-guidance.yml` — checks the commands and paths named in every
-  `AGENTS.md` against the tree with dokimi (manifest `dokimi/repo.yaml`); the
-  `repo scan` report goes to the job summary and does not fail the job; a name
-  that is not in the tree, such as an external one, goes in `.dokimi/scan.toml`
-  with a reason, and a gitignored one needs no entry there
+  `AGENTS.md` against the tree with dokimi (manifest `dokimi/repo.yaml`); a
+  failed claim fails the job, an unresolved one only goes to the job summary;
+  a name that is not in the tree, such as an external one, goes in
+  `.dokimi/scan.toml` with a reason, and a gitignored one needs no entry there
 
 The three pip workflows test the editable install: `build_pip.yml` runs
 `pytest mkl_random/tests`, the clang workflows `pytest --pyargs mkl_random`.
