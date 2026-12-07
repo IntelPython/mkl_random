@@ -4,6 +4,9 @@
 # A name a tracked .gitignore ignores, such as the .asv/ results of the benchmarks, is generated
 # rather than tracked; the reason dokimi gives names the .gitignore rule.
 gitignored = "ignore"
+# A backticked name that no tracked non-doc file has (a renamed function or module) is a failed
+# claim, not an unresolved one; a name from outside this repository needs an [[ignore]] entry.
+identifiers = "fail"
 
 [[ignore]]
 kind = "path"
