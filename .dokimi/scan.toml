@@ -17,3 +17,8 @@ reason = "DLL directory of a Windows conda environment, not of this repository"
 kind = "path"
 pattern = "numpy/random/tests"
 reason = "NumPy's test directory, which mkl_random/tests/third_party adapts"
+
+[[ignore]]
+kind = "identifier"
+pattern = "UniformBits*"
+reason = "oneMKL's UniformBits32 and UniformBits64 methods, viRngUniformBits32 and viRngUniformBits64 in the C API"
