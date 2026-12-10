@@ -2,6 +2,10 @@
 # lists each one it cannot find as unresolved_ignored, with the reason, and never fails on it.
 # The scan reads this file from .github/dokimi/, next to the manifest, before .dokimi/.
 
+# A path that starts with a dependency pyproject.toml declares, such as NumPy's numpy/random/tests,
+# which mkl_random/tests/third_party adapts, is a path in that package; the reason dokimi gives
+# names the dependency.
+dependencies = "ignore"
 # A name a tracked .gitignore ignores, such as the .asv/ results of the benchmarks, is generated
 # rather than tracked; the reason dokimi gives names the .gitignore rule.
 gitignored = "ignore"
@@ -13,11 +17,6 @@ identifiers = "fail"
 kind = "path"
 pattern = "Library/bin"
 reason = "DLL directory of a Windows conda environment, not of this repository"
-
-[[ignore]]
-kind = "path"
-pattern = "numpy/random/tests"
-reason = "NumPy's test directory, which mkl_random/tests/third_party adapts"
 
 [[ignore]]
 kind = "identifier"
