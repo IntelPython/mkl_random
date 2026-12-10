@@ -22,8 +22,8 @@ CI/CD workflows and repo automation.
   well, against the tree with dokimi; a failed claim, including a backticked
   name that no tracked file has, fails the job, and an unresolved one only
   goes to the job summary; a name that is not in the tree, such as an external
-  one, goes in `.dokimi/scan.toml` with a reason, and a gitignored one needs
-  no entry there
+  one, goes in `dokimi/scan.toml`, next to the manifest, with a reason, and a
+  gitignored one needs no entry there
 
 The three pip workflows test the editable install: `build_pip.yml` runs
 `pytest mkl_random/tests`, the clang workflows `pytest --pyargs mkl_random`.
