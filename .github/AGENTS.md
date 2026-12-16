@@ -20,7 +20,8 @@ CI/CD workflows and repo automation.
   instruction file (the `AGENTS.md` files and `copilot-instructions.md`
   today), and in the docs the manifest `dokimi/repo.yaml` lists to scan as
   well, against the tree with dokimi; a failed claim, including a backticked
-  name that no tracked file has, fails the job, and an unresolved one only
+  name that no tracked file has, fails the job (on a pull request, only a
+  failed claim that the pull request brings), and an unresolved one only
   goes to the job summary; a name that is not in the tree, such as an external
   one, goes in `dokimi/scan.toml`, next to the manifest, with a reason, and a
   gitignored one needs no entry there
