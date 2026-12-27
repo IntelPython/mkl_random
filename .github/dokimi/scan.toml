@@ -23,3 +23,13 @@ reason = "DLL directory of a Windows conda environment, not of this repository"
 kind = "identifier"
 pattern = "UniformBits*"
 reason = "oneMKL's UniformBits32 and UniformBits64 methods, viRngUniformBits32 and viRngUniformBits64 in the C API"
+
+# Docs the guidance names that the scan leaves out on purpose; without an entry, each run lists
+# them as named by the guidance and not scanned.
+[[unscanned]]
+path = "CHANGELOG.md"
+reason = "release history, which names what the tree had at the time"
+
+[[unscanned]]
+path = "coverity/README.md"
+reason = "most names in it are of Cython-generated code and of the CPython API, which the tree does not have"
